@@ -1,0 +1,128 @@
+{
+ "8GB -ncmoe 24 | MTP off": {
+  "vram_mib": 6454,
+  "code": {
+   "tps": 26.71,
+   "runs": [
+    25.92,
+    27.6,
+    26.62
+   ],
+   "accept_pct": null
+  },
+  "thai": {
+   "tps": 27.16,
+   "runs": [
+    27.27,
+    27.41,
+    26.82
+   ],
+   "accept_pct": null
+  }
+ },
+ "8GB -ncmoe 24 | MTP n=1": {
+  "vram_mib": 7122,
+  "code": {
+   "tps": 17.66,
+   "runs": [
+    18.16,
+    17.21,
+    17.6
+   ],
+   "accept_pct": 96.2
+  },
+  "thai": {
+   "tps": 12.28,
+   "runs": [
+    11.41,
+    12.66,
+    12.78
+   ],
+   "accept_pct": 36.4
+  }
+ },
+ "8GB -ncmoe 24 | MTP n=2": {
+  "vram_mib": 7017,
+  "code": {
+   "tps": 18.9,
+   "runs": [
+    18.09,
+    19.27,
+    19.34
+   ],
+   "accept_pct": 89.1
+  },
+  "thai": {
+   "tps": 9.36,
+   "runs": [
+    9.41,
+    9.41,
+    9.26
+   ],
+   "accept_pct": 24.7
+  }
+ },
+ "8GB -ncmoe 24 | MTP n=3": {
+  "vram_mib": 7064,
+  "code": {
+   "tps": 22.68,
+   "runs": [
+    23.14,
+    23.9,
+    20.99
+   ],
+   "accept_pct": 80.3
+  },
+  "thai": {
+   "tps": 9.78,
+   "runs": [
+    9.77,
+    9.79,
+    9.79
+   ],
+   "accept_pct": 18.4
+  }
+ },
+ "4GB -cmoe | MTP off": {
+  "vram_mib": 3227,
+  "code": {
+   "tps": 19.58,
+   "runs": [
+    19.78,
+    19.34,
+    19.63
+   ],
+   "accept_pct": null
+  },
+  "thai": {
+   "tps": 19.44,
+   "runs": [
+    18.8,
+    20.05,
+    19.48
+   ],
+   "accept_pct": null
+  }
+ },
+ "4GB -cmoe | MTP n=1": {
+  "vram_mib": 3375,
+  "code": {
+   "tps": 24.53,
+   "runs": [
+    33.78,
+    19.09,
+    20.71
+   ],
+   "accept_pct": 93.9
+  },
+  "thai": {
+   "tps": 17.25,
+   "runs": [
+    16.09,
+    17.29,
+    18.38
+   ],
+   "accept_pct": 43.3
+  }
+ }
+}

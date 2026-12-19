@@ -1,0 +1,65 @@
+{
+ "4GB -cmoe | MTP n=3": {
+  "vram_mib": 3434,
+  "code": {
+   "tps": 19.2,
+   "runs": [
+    20.13,
+    21.97,
+    15.5
+   ],
+   "accept_pct": 81.1
+  },
+  "thai": {
+   "tps": 9.35,
+   "runs": [
+    8.75,
+    8.43,
+    10.89
+   ],
+   "accept_pct": 18.6
+  }
+ },
+ "8GB -ncmoe 24 c32K | MTP off": {
+  "vram_mib": 6195,
+  "code": {
+   "tps": 27.63,
+   "runs": [
+    28.45,
+    28.34,
+    26.11
+   ],
+   "accept_pct": null
+  },
+  "thai": {
+   "tps": 26.01,
+   "runs": [
+    26.01,
+    26.31,
+    25.73
+   ],
+   "accept_pct": null
+  }
+ },
+ "8GB -ncmoe 24 c32K | MTP n=1": {
+  "vram_mib": 6340,
+  "code": {
+   "tps": 29.5,
+   "runs": [
+    30.61,
+    29.51,
+    28.39
+   ],
+   "accept_pct": 96.2
+  },
+  "thai": {
+   "tps": 14.74,
+   "runs": [
+    15.7,
+    12.98,
+    15.53
+   ],
+   "accept_pct": 36.4
+  }
+ }
+}
